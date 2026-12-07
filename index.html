@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мощность ячеек</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Мощность ячеек</h1>
+            <!-- <p class="subtitle">Кликните на ячейку для выделения</p> -->
+        </header>
+
+        <main>
+            <!-- 5 блок - в два столбца -->
+            <section class="table-section">
+                <h2>5 блок</h2>
+                <table id="block5-table" class="data-table two-column">
+                    <thead>
+                        <tr>
+                            <!-- <th colspan="2">5 блок</th> -->
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- 5Г1 | 5Г4 -->
+                        <tr class="group-header-row">
+                            <td class="group-header-centered"><strong>5Г1</strong></td>
+                            <td class="group-header-centered"><strong>5Г4</strong></td>
+                        </tr>
+                        <tr><td class="cell-selectable">9.4</td><td class="cell-selectable">10.1</td></tr>
+                        <tr><td class="cell-selectable">9.2.2.</td><td class="cell-selectable">10.3.2</td></tr>
+                        <tr><td class="cell-selectable">9.5</td><td class="cell-selectable">10.4</td></tr>
+                        <tr><td class="cell-selectable">9.1.2</td><td class="cell-selectable">10.5.2</td></tr>
+
+                        <!-- 5Г2 | 5Г5 -->
+                        <tr class="group-header-row">
+                            <td class="group-header-centered"><strong>5Г2</strong></td>
+                            <td class="group-header-centered"><strong>5Г5</strong></td>
+                        </tr>
+                        <tr><td class="cell-selectable">9.4.2</td><td class="cell-selectable">10.2.2</td></tr>
+                        <tr><td class="cell-selectable">9.1</td><td class="cell-selectable">10.3</td></tr>
+                        <tr><td class="cell-selectable">9.6.2</td><td class="cell-selectable">10.4.2</td></tr>
+                        <tr><td class="cell-selectable">9.3</td><td class="cell-selectable">10.6</td></tr>
+
+                        <!-- 5Г3 | 5Г6 -->
+                        <tr class="group-header-row">
+                            <td class="group-header-centered"><strong>5Г3</strong></td>
+                            <td class="group-header-centered"><strong>5Г6</strong></td>
+                        </tr>
+                        <tr><td class="cell-selectable">9.5.2</td><td class="cell-selectable">10.2</td></tr>
+                        <tr><td class="cell-selectable">9.3.2</td><td class="cell-selectable">10.1.2.</td></tr>
+                        <tr><td class="cell-selectable">9.6</td><td class="cell-selectable">10.5</td></tr>
+                        <tr><td class="cell-selectable">9.2</td><td class="cell-selectable">10.6.2</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Нечетная сторона - в два столбца -->
+            <section class="table-section">
+                <h2>Нечетная сторона</h2>
+                <table id="odd-table" class="data-table two-column">
+                    <thead>
+                        <tr>
+                            <!-- <th colspan="2">Нечетная сторона</th> -->
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- 4Г1 | 4Г7 -->
+                        <tr class="group-header-row">
+                            <td class="group-header-centered"><strong>4Г1</strong></td>
+                            <td class="group-header-centered"><strong>4Г7</strong></td>
+                        </tr>
+                        <tr><td class="cell-selectable">7.1.1</td><td class="cell-selectable">7.5.2</td></tr>
+                        <tr><td class="cell-selectable">7.5.1</td><td class="cell-selectable">7.9.2</td></tr>
+                        <tr><td class="cell-selectable">7.9.1</td><td class="cell-selectable">7.11.2</td></tr>
+                        <tr><td class="cell-selectable">7.6.1</td><td class="cell-selectable">7.7.2</td></tr>
+
+                        <!-- 4Г3 | 4Г9 -->
+                        <tr class="group-header-row">
+                            <td class="group-header-centered"><strong>4Г3</strong></td>
+                            <td class="group-header-centered"><strong>4Г9</strong></td>
+                        </tr>
+                        <tr><td class="cell-selectable">7.3.1</td><td class="cell-selectable">7.2.2</td></tr>
+                        <tr><td class="cell-selectable">7.7.1</td><td class="cell-selectable">7.12.2</td></tr>
+                        <tr><td class="cell-selectable">7.10.1</td><td class="cell-selectable">7.4.2</td></tr>
+                        <tr><td class="cell-selectable">7.11.1</td><td class="cell-selectable">7.8.2</td></tr>
+
+                        <!-- 4Г5 | 4Г11 -->
+                        <tr class="group-header-row">
+                            <td class="group-header-centered"><strong>4Г5</strong></td>
+                            <td class="group-header-centered"><strong>4Г11</strong></td>
+                        </tr>
+                        <tr><td class="cell-selectable">7.2.1</td><td class="cell-selectable">7.1.2</td></tr>
+                        <tr><td class="cell-selectable">7.4.1</td><td class="cell-selectable">7.3.2</td></tr>
+                        <tr><td class="cell-selectable">7.8.1</td><td class="cell-selectable">7.6.2</td></tr>
+                        <tr><td class="cell-selectable">7.12.1</td><td class="cell-selectable">7.10.2</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Четная сторона - в два столбца -->
+            <section class="table-section">
+                <h2>Четная сторона</h2>
+                <table id="even-table" class="data-table two-column">
+                    <thead>
+                        <tr>
+                            <!-- <th colspan="2">Четная сторона</th> -->
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- 4Г2 | 4Г8 -->
+                        <tr class="group-header-row">
+                            <td class="group-header-centered"><strong>4Г2</strong></td>
+                            <td class="group-header-centered"><strong>4Г8</strong></td>
+                        </tr>
+                        <tr><td class="cell-selectable">8.7.1</td><td class="cell-selectable">8.2.2</td></tr>
+                        <tr><td class="cell-selectable">8.3.1</td><td class="cell-selectable">8.3.2</td></tr>
+                        <tr><td class="cell-selectable">8.8.1</td><td class="cell-selectable">8.8.2</td></tr>
+                        <tr><td class="cell-selectable">8.10.1</td><td class="cell-selectable">8.9.2</td></tr>
+
+                        <!-- 4Г4 | 4Г10 -->
+                        <tr class="group-header-row">
+                            <td class="group-header-centered"><strong>4Г4</strong></td>
+                            <td class="group-header-centered"><strong>4Г10</strong></td>
+                        </tr>
+                        <tr><td class="cell-selectable">8.1.1</td><td class="cell-selectable">8.1.2</td></tr>
+                        <tr><td class="cell-selectable">8.6.1</td><td class="cell-selectable">8.6.2</td></tr>
+                        <tr><td class="cell-selectable">8.2.1</td><td class="cell-selectable">8.7.2</td></tr>
+                        <tr><td class="cell-selectable">8.12.1</td><td class="cell-selectable">8.12.2</td></tr>
+
+                        <!-- 4Г6 | 4Г12 -->
+                        <tr class="group-header-row">
+                            <td class="group-header-centered"><strong>4Г6</strong></td>
+                            <td class="group-header-centered"><strong>4Г12</strong></td>
+                        </tr>
+                        <tr><td class="cell-selectable">8.4.1</td><td class="cell-selectable">8.4.2</td></tr>
+                        <tr><td class="cell-selectable">8.5.1</td><td class="cell-selectable">8.5.2</td></tr>
+                        <tr><td class="cell-selectable">8.9.1</td><td class="cell-selectable">8.10.2</td></tr>
+                        <tr><td class="cell-selectable">8.11.1</td><td class="cell-selectable">8.11.2</td></tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+
+        <footer>
+            <button id="clear-selection" class="btn">Очистить выделение</button>
+        </footer>
+    </div>
+
+    <!-- Фиксированная панель ввода внизу viewport -->
+    <div class="fixed-input-bar">
+        <div class="fixed-input-row">
+            <label for="bottom-input" class="fixed-input-label">В общем:</label>
+            <div class="sign-input-group">
+                <button type="button" id="sign-toggle" class="sign-btn" aria-label="Сменить знак" title="Сменить знак (+/-)">
+                    <span class="sign-icon">±</span>
+                </button>
+                <input type="number" id="bottom-input" class="fixed-input" placeholder="Введите число..." min="-999999" max="999999" step="0.01" />
+            </div>
+        </div>
+        <div class="fixed-buttons-row">
+            <button type="button" class="quick-btn" data-value="25">25</button>
+            <button type="button" class="quick-btn" data-value="50">50</button>
+            <button type="button" class="quick-btn" data-value="75">75</button>
+            <button type="button" class="quick-btn" data-value="100">100</button>
+        </div>
+    </div>
+
+    <!-- Шторка с результатом -->
+    <div class="sheet-overlay" id="sheet-overlay"></div>
+    <div class="sheet" id="result-sheet">
+        <div class="sheet-header">
+            <h3>Результат</h3>
+            <button type="button" class="sheet-close" id="sheet-close" aria-label="Закрыть">×</button>
+        </div>
+        <div class="sheet-content">
+            <textarea id="result-textarea" class="result-textarea" readonly placeholder="Выделите группы или ячейки и введите значение..."></textarea>
+        </div>
+        <div class="sheet-footer">
+            <button type="button" class="sheet-btn copy-btn" id="copy-btn">Скопировать</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
