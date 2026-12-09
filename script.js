@@ -117,7 +117,7 @@ window.logSelectedGroups = function() {
             const num = parseFloat(globalValue);
             const sign = num >= 0 ? '+' : '';
             lines.push(''); // Пустая строка перед "В общем"
-            lines.push(`В общем ${sign}${globalValue}`);
+            lines.push(`В общем ${sign}${globalValue} \n\nИнтервал 30 секунд`);
 
             outputBlocks.push(lines.join('\n'));
         }
