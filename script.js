@@ -124,7 +124,7 @@ window.logSelectedGroups = function() {
     }
 
     // Формируем итоговый текст
-    const resultText = outputBlocks.join('\n\n');
+    const resultText = outputBlocks.join('\n\n') + '\n\nИнтервал 30 секунд';
     
     // Обновляем шторку (полностью заменяем текст)
     updateSheet(resultText);
